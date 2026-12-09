@@ -7,7 +7,7 @@ it always writes the same bytes, with no trailing newline.
 
 import os
 
-LINE = "Revert bad deploy, checkout takes orders again"
+LINE = "Revert 4:58 PM deploy; checkout takes orders again"
 
 # The sealed gate: entry.txt must be 1-100 UTF-8 characters, not only
 # whitespace. Fail loudly here rather than shipping an invalid entry.
